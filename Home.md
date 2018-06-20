@@ -27,6 +27,12 @@ echo "STATIC_ROOT = os.path.join(BASE_DIR, 'static')" >> mysite/settings.py
 python3 manage.py migrate
 ```
 
+## collezioniamo i file statici
+
+```
+python3 manage.py collectstatic
+```
+
 ## creiamo la configurazione web su python anywhere
 
 **Ricordatevi di sostituire il mio username con il vostro vero username**
