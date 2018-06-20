@@ -1,4 +1,4 @@
-Dalla proprima home in  una console bash su python anywhere dare i seguenti comandi:
+Dalla propria home in una console bash su python anywhere dare i seguenti comandi:
 
 ## creiamo un virtual environment
 
