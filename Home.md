@@ -18,13 +18,13 @@ pip install django
 mkdir mysite
 cd mysite
 django-admin startproject mysite
+cd mysite
 echo "STATIC_ROOT = os.path.join(BASE_DIR, 'static')" >> mysite/settings.py
 ```
 
 ## creiamo il database
 
 ```
-cd mysite
 python3 manage.py migrate
 ```
 
