@@ -50,9 +50,7 @@ python3 manage.py collectstatic
 
 ## mettiamo la nostra configurazione dell'applicazione web
 
-**Ricordatevi di sostituire iltuousername con il vostro vero username**
-
-In `/var/www/iltuousername_pythonanywhere_com_wsgi.py` togliere tutto e inserire il segutente codice:
+In `/var/www/iltuousername_pythonanywhere_com_wsgi.py` (tutto lowercase) togliere tutto e inserire il seguente codice:
 
 ```
 import os
