@@ -6,6 +6,8 @@ Dalla propria home in una console bash su python anywhere dare i seguenti comand
 mkvirtualenv --python=/usr/bin/python3.6 mysite
 ```
 
+Dovreste vedere nella vostra console `(mysite)`. Per rientrare nel virtualenv dare il comando `workon mysite`.
+
 ## installiamoci dentro django
 
 ```
@@ -50,7 +52,7 @@ python3 manage.py collectstatic
 
 **Ricordatevi di sostituire iltuousername con il vostro vero username**
 
-In `/var/www/iltuousername_pythonanywhere_com_wsgi.py` togliere tutto e insere il segutente codice:
+In `/var/www/iltuousername_pythonanywhere_com_wsgi.py` togliere tutto e inserire il segutente codice:
 
 ```
 import os
